@@ -8,6 +8,7 @@ import {
   SiNextdotjs,
   SiTailwindcss,
   SiTypescript,
+  SiPostgresql,
 } from "react-icons/si";
 
 import Tilt from "react-parallax-tilt";
@@ -36,6 +37,10 @@ const skills = [
   {
     name: "Typescript",
     icon: <SiTypescript />,
+  },
+  {
+    name: "Postgresql",
+    icon: <SiPostgresql />,
   },
 ];
 
