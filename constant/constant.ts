@@ -7,13 +7,19 @@ export const NavLinks = [
 
   {
     id: 2,
-    url: "#",
-    label: "Home2",
+    url: "#projects",
+    label: "Projetos",
   },
 
   {
     id: 3,
-    url: "#",
-    label: "Home3",
+    url: "#skills",
+    label: "Tecnologias e linguagens",
+  },
+
+  {
+    id: 4,
+    url: "#contact",
+    label: "Contato",
   },
 ];
